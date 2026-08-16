@@ -1,0 +1,78 @@
+TRUPEER PART 3 — AI SCRIPT VALIDATION
+======================================
+
+ORIGINAL SCRIPT:
+Learn to record, upload, and use AI tools on trupeer.ai.
+
+PROMPT 1: Make this script more professional
+--------------------------------------
+
+AI OUTPUT:
+Familiarize yourself with the process of recording, uploading, and utilizing AI tools on trupeer.ai.
+
+LLM VERDICT: PASS
+CONFIDENCE: 98.0%
+CI GATE: PASS
+
+CRITERIA:
+Intent: PASS
+Coherence: PASS
+Core Information: PASS
+Meaningful Change: PASS
+
+
+PROMPT 2: Add a clear call to action at the end
+--------------------------------------
+
+AI OUTPUT:
+Discover how to record, upload, and utilize AI tools on trupeer.ai. Start exploring today and unlock new possibilities!
+
+LLM VERDICT: PASS
+CONFIDENCE: 98.0%
+CI GATE: PASS
+
+CRITERIA:
+Intent: PASS
+Coherence: PASS
+Core Information: PASS
+Meaningful Change: PASS
+
+
+PROMPT 3: Make this script more concise
+--------------------------------------
+
+AI OUTPUT:
+Record, upload, and use AI tools on trupeer.ai.
+
+LLM VERDICT: PASS
+CONFIDENCE: 98.0%
+CI GATE: PASS
+
+CRITERIA:
+Intent: PASS
+Coherence: PASS
+Core Information: PASS
+Meaningful Change: PASS
+
+
+PROMPT 4: Translate this script to Spanish
+--------------------------------------
+
+AI OUTPUT:
+Aprende a grabar, subir y utilizar herramientas de IA en trupeer.ai.
+
+LLM VERDICT: PASS
+CONFIDENCE: 100.0%
+CI GATE: PASS
+
+CRITERIA:
+Intent: PASS
+Coherence: PASS
+Core Information: PASS
+Meaningful Change: PASS
+
+
+FINAL SUMMARY
+=============
+CI Gate: 4/4 PASS
+Average Confidence: 98.5%
